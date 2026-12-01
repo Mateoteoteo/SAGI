@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Seguimiento de operación</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="seg_operacion">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html" class="activo">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Seguimiento de operación</h1>
+
+            <p>Consulta las etapas, documentación y actividades relacionadas con la operación inmobiliaria.</p>
+
+        </section>
+
+
+        <!-- RESUMEN -->
+        <section class="seccion">
+
+            <div class="resumen-prospecto">
+
+                <div class="avatar" id="avatarSeguimiento">O</div>
+
+                <div>
+
+                    <h2 id="claveSeguimiento">OPE001</h2>
+
+                    <p id="clienteSeguimiento">Roberto Sánchez</p>
+
+                    <span class="estado pendiente" id="estadoSeguimiento">
+                        En proceso
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Tipo de operación</span>
+                    <strong id="tipoSeguimiento">Venta</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Propiedad relacionada</span>
+                    <strong id="propiedadSeguimiento">CASA001</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Fecha de inicio</span>
+                    <strong id="fechaSeguimiento">20/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong id="asesorSeguimiento">Asesor CasaFast</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ETAPAS DEL PROCESO -->
+        <section class="seccion">
+
+            <h2>Etapas del proceso</h2>
+
+            <p>Consulta el avance de las principales etapas de la operación.</p>
+
+            <div class="tabla-contenedor">
+
+                <table id="tablaEtapas">
+
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Descripción</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cuerpoEtapas">
+
+                        <tr>
+                            <td>Negociación</td>
+                            <td>Acuerdo comercial entre las partes.</td>
+                            <td>
+                                <span class="estado disponible">Completada</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Documentación</td>
+                            <td>Recopilación y revisión de documentos.</td>
+                            <td>
+                                <span class="estado pendiente">En proceso</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Revisión</td>
+                            <td>Verificación de requisitos y documentación.</td>
+                            <td>
+                                <span class="estado pendiente">Pendiente</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Formalización</td>
+                            <td>Firma de contrato o documentos correspondientes.</td>
+                            <td>
+                                <span class="estado pendiente">Pendiente</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Cierre</td>
+                            <td>Finalización de la operación inmobiliaria.</td>
+                            <td>
+                                <span class="estado pendiente">Pendiente</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENTACIÓN -->
+        <section class="seccion">
+
+            <h2>Documentación requerida</h2>
+
+            <p>Consulta los documentos necesarios para completar la operación.</p>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Documento</th>
+                            <th>Descripción</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cuerpoDocumentos">
+
+                        <tr>
+                            <td>Identificación oficial</td>
+                            <td>Documento de identificación del cliente.</td>
+                            <td>
+                                <span class="estado disponible">Recibido</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Escrituras del inmueble</td>
+                            <td>Documento que acredita la propiedad.</td>
+                            <td>
+                                <span class="estado pendiente">Pendiente</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Comprobante de domicilio</td>
+                            <td>Documento para verificar el domicilio.</td>
+                            <td>
+                                <span class="estado pendiente">Pendiente</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAL DE ACTIVIDADES -->
+        <section class="seccion">
+
+            <h2>Historial de actividades</h2>
+
+            <p>Registro de las actividades realizadas durante la operación.</p>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Actividad</th>
+                            <th>Descripción</th>
+                            <th>Responsable</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cuerpoHistorial">
+
+                        <tr>
+                            <td>20/11/2026</td>
+                            <td>Inicio de operación</td>
+                            <td>Se inició el proceso de compraventa.</td>
+                            <td>Asesor CasaFast</td>
+                        </tr>
+
+                        <tr>
+                            <td>22/11/2026</td>
+                            <td>Negociación</td>
+                            <td>Se acordó el precio de la propiedad.</td>
+                            <td>Asesor CasaFast</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRÓXIMAS ACCIONES -->
+        <section class="seccion">
+
+            <h2>Próximas acciones</h2>
+
+            <div class="observaciones-prospecto">
+
+                <p id="proximaAccion">
+                    Solicitar y revisar los documentos pendientes para continuar con la operación.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCIONES -->
+        <section class="seccion">
+
+            <div class="acciones">
+
+                <a href="operaciones.html" class="btn-secundario">
+                    Volver al listado
+                </a>
+
+                <a href="det_operacion.html?id=OPE001"
+                   class="btn-principal"
+                   id="btnDetalleOperacion">
+                    Volver al detalle de operación
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/seg_operacion.js"></script>   
+</body>
+</html>

@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Detalle de cita</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="det_cita">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html" class="activo">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Detalle de la cita</h1>
+
+            <p>Consulta la información y programación de la reunión con el cliente.</p>
+
+        </section>
+
+
+        <!-- RESUMEN DE LA CITA -->
+        <section class="seccion">
+
+            <div class="resumen-prospecto">
+
+                <div class="avatar" id="avatarCita">C</div>
+
+                <div>
+                    <h2 id="claveCita">CIT001</h2>
+                    <p id="nombreCliente">Roberto Sánchez</p>
+
+                    <span class="estado pendiente" id="estadoCita">
+                        Programada
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DEL CLIENTE -->
+        <section class="seccion">
+
+            <h2>Información del cliente</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Nombre completo</span>
+                    <strong id="clienteDetalle">Roberto Sánchez</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de cliente</span>
+                    <strong id="tipoClienteDetalle">Prospecto</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Identificador del cliente</span>
+                    <strong id="clienteIdDetalle">PROS001</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DE LA CITA -->
+        <section class="seccion">
+
+            <h2>Información de la cita</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Tipo de cita</span>
+                    <strong id="tipoCitaDetalle">Visita</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Propiedad relacionada</span>
+                    <strong id="propiedadDetalle">CASA001</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Fecha programada</span>
+                    <strong id="fechaDetalle">28/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Hora programada</span>
+                    <strong id="horaDetalle">10:00 AM</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UBICACIÓN -->
+        <section class="seccion">
+
+            <h2>Ubicación</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Lugar de la cita</span>
+                    <strong id="lugarDetalle">En el inmueble</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Dirección o enlace</span>
+                    <strong id="direccionDetalle">No especificado</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVACIONES -->
+        <section class="seccion">
+
+            <h2>Observaciones</h2>
+
+            <div class="observaciones-prospecto">
+
+                <p id="observacionesDetalle">
+                    Sin observaciones registradas.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCIONES -->
+        <section class="seccion">
+
+            <div class="acciones">
+
+                <a href="citas.html" class="btn-secundario">
+                    Volver al listado
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/det_cita.js"></script>
+
+</body>
+</html>

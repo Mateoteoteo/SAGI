@@ -1,0 +1,1283 @@
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+
+/* ==========================================
+   2. MENÚ SUPERIOR
+========================================== */
+
+.navbar {
+    background: #12345a;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo span {
+    color: #cbd8e8;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover,
+.menu .activo {
+    color: #76b5ff;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.usuario button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   3. CONTENIDO GENERAL
+========================================== */
+
+.contenido {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px;
+}
+
+.encabezado {
+    margin-bottom: 25px;
+}
+
+.encabezado h1,
+.seccion h2,
+.encabezado-modulo h2 {
+    color: #12345a;
+    margin-bottom: 8px;
+}
+
+.seccion {
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   4. ESTADÍSTICAS
+========================================== */
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    color: #12345a;
+    font-size: 16px;
+}
+
+.numero {
+    color: #2475c7;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+
+/* ==========================================
+   5. ACCESOS RÁPIDOS
+========================================== */
+
+.accesos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.acceso {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    border-left: 4px solid #2475c7;
+}
+
+.acceso h3 {
+    color: #12345a;
+    margin-bottom: 8px;
+}
+
+
+/* ==========================================
+   6. TABLAS
+========================================== */
+
+.tabla-contenedor {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    color: #12345a;
+}
+
+
+/* ==========================================
+   7. ESTADOS GENERALES
+========================================== */
+
+.estado {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.pendiente {
+    background: #fff0ce;
+    color: #9b6900;
+}
+
+.confirmada {
+    background: #d9f5e4;
+    color: #16733c;
+}
+
+
+/* ==========================================
+   8. ENCABEZADOS DE MÓDULOS
+========================================== */
+
+.encabezado-modulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.btn-principal {
+    background: #2475c7;
+    color: white;
+    text-decoration: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+}
+
+
+/* ==========================================
+   9. FILTROS
+========================================== */
+
+.contenedor-filtros {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.filtros-titulo h3 {
+    color: #12345a;
+    margin-bottom: 5px;
+}
+
+.filtros-titulo p {
+    color: #718096;
+    font-size: 13px;
+}
+
+.filtros-contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.filtro-busqueda,
+.filtro-select {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filtro-busqueda label,
+.filtro-select label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.filtro-busqueda input,
+.filtro-select select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7e0eb;
+    border-radius: 5px;
+    background: #f8fafc;
+}
+
+.filtros-pie {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.filtros-pie button {
+    background: none;
+    border: none;
+    color: #2475c7;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   10. LISTADO DE PROPIEDADES
+========================================== */
+
+.listado-propiedades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.tarjeta-propiedad {
+    background: white;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.imagen-propiedad {
+    width: 100%;
+    height: 190px;
+    background: #e9eef4;
+    position: relative;
+}
+
+.imagen-propiedad img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.estado-propiedad {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.disponible {
+    background: #d9f5e4;
+    color: #16733c;
+}
+
+.apartada {
+    background: #fff0ce;
+    color: #9b6900;
+}
+
+.revision {
+    background: #e4edff;
+    color: #285b9c;
+}
+
+.sin-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.texto-sin-imagen {
+    color: #8492a6;
+    font-size: 14px;
+}
+
+.info-propiedad {
+    padding: 18px;
+}
+
+.clave-propiedad {
+    color: #718096;
+    font-size: 12px;
+}
+
+.info-propiedad h3 {
+    color: #12345a;
+    margin: 8px 0;
+}
+
+.ubicacion-propiedad {
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.precio-propiedad {
+    color: #2475c7;
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.caracteristicas-propiedad {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 17px;
+}
+
+.caracteristicas-propiedad span {
+    background: #f1f5f9;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.btn-detalles {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background: #12345a;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+/* ==========================================
+   11. FORMULARIO DE PROPIEDADES
+========================================== */
+
+.formulario-propiedad {
+    width: 100%;
+}
+
+.formulario-seccion {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.formulario-seccion h2 {
+    color: #12345a;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.descripcion-formulario {
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.formulario-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-completo {
+    grid-column: 1 / 3;
+}
+
+.campo-formulario label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7e0eb;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    background: #f8fafc;
+}
+
+.campo-formulario textarea {
+    resize: vertical;
+}
+
+.campo-formulario small {
+    color: #718096;
+    font-size: 12px;
+}
+
+.acciones-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.btn-cancelar,
+.btn-guardar {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    background: #e5eaf0;
+    color: #334155;
+}
+
+.btn-guardar {
+    background: #2475c7;
+    color: white;
+}
+
+
+/* ==========================================
+   12. DETALLES DEL INMUEBLE
+========================================== */
+
+.volver {
+    display: inline-block;
+    color: #2475c7;
+    text-decoration: none;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.detalle-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.detalle-encabezado p {
+    color: #718096;
+    margin-top: 8px;
+}
+
+.detalle-resumen {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.detalle-precio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.tipo-operacion {
+    background: #e5f0ff;
+    color: #2475c7;
+    padding: 7px 12px;
+    border-radius: 5px;
+    width: fit-content;
+    font-size: 13px;
+}
+
+.detalle-precio h2 {
+    color: #12345a;
+    font-size: 27px;
+}
+
+.detalle-precio p {
+    color: #718096;
+    font-size: 13px;
+}
+
+.detalle-caracteristicas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.detalle-caracteristicas span {
+    background: #f1f5f9;
+    padding: 9px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   13. ETIQUETAS DE OPERACIÓN Y ESTADO
+========================================== */
+
+.etiquetas-detalle {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.etiquetas-detalle .estado-propiedad {
+    position: static;
+    display: inline-block;
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   14. GALERÍA DE FOTOGRAFÍAS
+========================================== */
+
+.galeria-detalles {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #e9eef4;
+}
+
+.foto-principal {
+    width: 100%;
+    height: 100%;
+}
+
+.foto-principal img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flecha-galeria {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(18, 52, 90, 0.85);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.flecha-galeria:hover {
+    background: #12345a;
+}
+
+.flecha-galeria.anterior {
+    left: 15px;
+}
+
+.flecha-galeria.siguiente {
+    right: 15px;
+}
+
+.contador-fotos {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background: rgba(18, 52, 90, 0.85);
+    color: white;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   15. SECCIONES DE INFORMACIÓN
+========================================== */
+
+.detalle-seccion {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.detalle-seccion h2 {
+    color: #12345a;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.detalle-seccion > p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.detalle-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.detalle-grid span {
+    color: #718096;
+    font-size: 13px;
+}
+
+.detalle-grid strong {
+    color: #334155;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   16. DOCUMENTACIÓN DEL INMUEBLE
+========================================== */
+
+.documento-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5eaf0;
+}
+
+.documento-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.documento-informacion strong {
+    color: #1e293b;
+}
+
+.documento-item p {
+    color: #718096;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.estado-documento {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+.recibido {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.acciones-documento {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-ver-documento,
+.btn-descargar-documento {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.btn-ver-documento {
+    background: #e5f0ff;
+    color: #2475c7;
+}
+
+.btn-ver-documento:hover {
+    background: #d4e6ff;
+}
+
+.btn-descargar-documento {
+    background: #12345a;
+    color: white;
+}
+
+.btn-descargar-documento:hover {
+    background: #2475c7;
+}
+
+.documento-sin-archivo {
+    color: #8492a6;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   17. ACCIONES DE DETALLES
+========================================== */
+
+.acciones-detalle {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   18. ADAPTACIÓN PARA TABLETS
+========================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .accesos {
+        grid-template-columns: 1fr;
+    }
+
+    .listado-propiedades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ==========================================
+   19. ADAPTACIÓN PARA CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .contenido {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .usuario {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .tarjeta {
+        padding: 15px;
+    }
+
+    .numero {
+        font-size: 24px;
+    }
+
+    .filtros-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .listado-propiedades {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado-modulo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .formulario-seccion {
+        padding: 16px;
+    }
+
+    .formulario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-completo {
+        grid-column: 1;
+    }
+
+    .acciones-formulario {
+        flex-direction: column;
+    }
+
+    .btn-cancelar,
+    .btn-guardar {
+        text-align: center;
+        width: 100%;
+    }
+
+    .detalle-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-encabezado {
+        align-items: flex-start;
+    }
+
+    .galeria-detalles {
+        height: 280px;
+    }
+
+    .flecha-galeria {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+    .documento-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .acciones-documento {
+        justify-content: flex-start;
+    }
+
+    .acciones-detalle {
+        flex-direction: column;
+    }
+
+    .acciones-detalle a,
+    .acciones-detalle button {
+        text-align: center;
+        width: 100%;
+    }
+}
+
+/* FORMULARIO DE PROPIETARIOS */
+
+.seccion form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.seccion form h2 {
+    color: #173b61;
+    font-size: 21px;
+    margin: 20px 0 15px;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #173b61;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d1dbe6;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #2878c7;
+}
+
+.acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-secundario,
+.btn-principal {
+    padding: 11px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-secundario {
+    background: #e5eaf0;
+    color: #173b61;
+}
+
+.btn-principal {
+    background: #2878c7;
+    color: white;
+    border: none;
+}
+
+@media (max-width: 700px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .acciones {
+        flex-direction: column;
+    }
+}
+
+/* DETALLES DEL PROPIETARIO */
+
+.propietario-resumen {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.propietario-avatar {
+    width: 65px;
+    height: 65px;
+    background: #e5edf7;
+    color: #173b61;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.propietario-identidad {
+    flex: 1;
+}
+
+.propietario-identidad h2 {
+    margin-bottom: 5px;
+    color: #173b61;
+}
+
+.propietario-identidad p {
+    color: #66788a;
+    margin-bottom: 8px;
+}
+
+.propietario-acciones {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.detalle-propietario-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.detalle-dato {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5eaf0;
+}
+
+.detalle-dato span {
+    color: #718096;
+    font-size: 13px;
+}
+
+.detalle-dato strong {
+    color: #173b61;
+    font-size: 15px;
+}
+
+.contador-propiedades {
+    background: #e5edf7;
+    color: #173b61;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.observaciones-propietario {
+    background: #f5f8fc;
+    padding: 18px;
+    border-radius: 7px;
+    border-left: 4px solid #2878c7;
+    line-height: 1.6;
+}
+
+.btn-tabla {
+    display: inline-block;
+    background: #173b61;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+    .detalle-propietario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .propietario-resumen {
+        align-items: flex-start;
+    }
+
+    .propietario-acciones {
+        width: 100%;
+    }
+
+}
+/* ENCABEZADO DE PROSPECTOS */
+
+.encabezado-prospectos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.encabezado-prospectos h1 {
+    margin-bottom: 8px;
+}
+
+.encabezado-prospectos p {
+    margin: 0;
+}
+
+.encabezado-prospectos .btn-principal {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+    .encabezado-prospectos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/* DISTRIBUCION DE FILTROS DE PROSPECTOS */
+
+.filtros {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 18px;
+    align-items: end;
+}
+
+.filtros .campo {
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.filtros input,
+.filtros select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+    .filtros {
+        grid-template-columns: 1fr;
+    }
+}     
+    
+/* DETALLES DEL PROSPECTO */
+
+.resumen-prospecto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.prospecto-avatar {
+    width: 65px;
+    height: 65px;
+    background: #e5edf7;
+    color: #173b61;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.prospecto-identidad {
+    flex: 1;
+}
+
+.prospecto-identidad h2 {
+    color: #173b61;
+    margin-bottom: 5px;
+}
+
+.prospecto-identidad p {
+    color: #718096;
+    margin-bottom: 8px;
+}
+
+.prospecto-acciones {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.detalle-prospecto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.acciones-historial {
+    margin-top: 20px;
+}
+
+.observaciones-prospecto {
+    background: #f5f8fc;
+    padding: 18px;
+    border-radius: 7px;
+    border-left: 4px solid #2878c7;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+
+    .detalle-prospecto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen-prospecto {
+        align-items: flex-start;
+    }
+
+    .prospecto-acciones {
+        width: 100%;
+    }
+
+}
+
+
+
+/* Estado cancelado / rechazado */
+.cancelado {
+    background: #fde2e2;
+    color: #a12626;
+}

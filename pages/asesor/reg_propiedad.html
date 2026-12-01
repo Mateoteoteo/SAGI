@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Registrar propiedad</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="reg_propiedad">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html" class="activo">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="#">Citas</a>
+            <a href="#">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+            <h1>Registrar inmueble</h1>
+            <p>Ingresa la información del propietario y de la propiedad.</p>
+        </section>
+
+        <form class="formulario-propiedad" id="formularioPropiedad">
+
+            <!-- DATOS DEL PROPIETARIO -->
+            <section class="formulario-seccion">
+
+                <h2>1. Información del propietario</h2>
+                <p class="descripcion-formulario">
+                    Datos de contacto de la persona que ofrece el inmueble.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="nombrePropietario">Nombre completo *</label>
+                        <input type="text"  id="nombrePropietario" name="nombrePropietario"
+                            placeholder="Nombre del propietario" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="telefonoPropietario">Teléfono *</label>
+                        <input type="tel"  id="telefonoPropietario" name="telefonoPropietario"
+                            placeholder="Ej. 6671234567" required>
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="correoPropietario">Correo electrónico</label>
+                        <input type="email"  id="correoPropietario" name="correoPropietario"
+                            placeholder="correo@ejemplo.com">
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- DATOS GENERALES DEL INMUEBLE -->
+            <section class="formulario-seccion">
+
+                <h2>2. Información del inmueble</h2>
+                <p class="descripcion-formulario">
+                    Datos generales para identificar la propiedad.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="nombreInmueble">Nombre o referencia *</label>
+                        <input type="text"  id="nombreInmueble" name="nombreInmueble"
+                            placeholder="Ej. Casa residencial" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="tipoInmueble">Tipo de inmueble *</label>
+                        <select  id="tipoInmueble" name="tipoInmueble" required>
+                            <option value="">Seleccionar tipo</option>
+                            <option value="casa">Casa</option>
+                            <option value="departamento">Departamento</option>
+                            <option value="terreno">Terreno</option>
+                            <option value="local">Local comercial</option>
+                            <option value="oficina">Oficina</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="operacion">Tipo de operación *</label>
+                        <select  id="operacion" name="operacion" required>
+                            <option value="">Seleccionar operación</option>
+                            <option value="venta">Venta</option>
+                            <option value="renta">Renta</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="claveInmueble">Clave del inmueble</label>
+                        <input type="text"  id="claveInmueble" name="claveInmueble"
+                            placeholder="Se asignará posteriormente" disabled>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- UBICACION -->
+            <section class="formulario-seccion">
+
+                <h2>3. Ubicación del inmueble</h2>
+                <p class="descripcion-formulario">
+                    Dirección para el control interno de CasaFast.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="ciudad">Ciudad *</label>
+                        <input type="text"  id="ciudad" name="ciudad"
+                            placeholder="Ej. Culiacán" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="colonia">Colonia *</label>
+                        <input type="text"  id="colonia" name="colonia"
+                            placeholder="Nombre de la colonia" required>
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="direccion">Calle y número *</label>
+                        <input type="text"  id="direccion" name="direccion"
+                            placeholder="Dirección completa" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="codigoPostal">Código postal</label>
+                        <input type="text"  id="codigoPostal" name="codigoPostal"
+                            placeholder="Ej. 80000">
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CARACTERISTICAS -->
+            <section class="formulario-seccion">
+
+                <h2>4. Características del inmueble</h2>
+                <p class="descripcion-formulario">
+                    Describe las características principales de la propiedad.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="habitaciones">Habitaciones</label>
+                        <input type="number"  id="habitaciones" name="habitaciones" min="0"
+                            placeholder="Ej. 3">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="banos">Baños</label>
+                        <input type="number"  id="banos" name="banos" min="0"
+                            placeholder="Ej. 2">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="superficieTerreno">Superficie del terreno (m²)</label>
+                        <input type="number"  id="superficieTerreno" name="superficieTerreno" min="0"
+                            placeholder="Ej. 150">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="superficieConstruccion">Superficie de construcción (m²)</label>
+                        <input type="number"  id="superficieConstruccion" name="superficieConstruccion" min="0"
+                            placeholder="Ej. 120">
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="descripcion">Descripción del inmueble</label>
+                        <textarea  id="descripcion" name="descripcion" rows="4"
+                            placeholder="Describe las características, distribución y servicios del inmueble..."></textarea>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FOTOGRAFIAS -->
+            <section class="formulario-seccion">
+
+                <h2>5. Fotografías</h2>
+                <p class="descripcion-formulario">
+                    Selecciona las fotografías del inmueble.
+                </p>
+
+                <div class="campo-formulario">
+                    <label for="fotografias">Imágenes del inmueble</label>
+                    <input type="file"  id="fotografias" name="fotografias[]"
+                        accept="image/*" multiple>
+                    <small>Selecciona una o varias imágenes.</small>
+                </div>
+
+            </section>
+
+            <!-- CONDICIONES DE VENTA -->
+            <section class="formulario-seccion" id="seccionVenta">
+
+                <h2>6. Condiciones comerciales de venta</h2>
+                <p class="descripcion-formulario">
+                    Información correspondiente a inmuebles en venta.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="precioVenta">Precio de venta (MXN)</label>
+                        <input type="number"  id="precioVenta" name="precioVenta"
+                            min="0" placeholder="Ej. 2500000">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="exclusividad">Contrato de exclusividad</label>
+                        <select  id="exclusividad" name="exclusividad">
+                            <option value="">Seleccionar</option>
+                            <option value="si">Sí</option>
+                            <option value="no">No</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="avaluoVenta">Valor del avalúo (MXN)</label>
+                        <input type="number"  id="avaluoVenta" name="avaluoVenta"
+                            min="0" placeholder="Valor acordado">
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CONDICIONES DE RENTA -->
+            <section class="formulario-seccion" id="seccionRenta">
+
+                <h2>7. Condiciones comerciales de renta</h2>
+                <p class="descripcion-formulario">
+                    Información correspondiente a inmuebles en renta.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario">
+                        <label for="rentaMensual">Renta mensual (MXN)</label>
+                        <input type="number"  id="rentaMensual" name="rentaMensual"
+                            min="0" placeholder="Ej. 8000">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="deposito">Depósito (MXN)</label>
+                        <input type="number"  id="deposito" name="deposito"
+                            min="0" placeholder="Ej. 8000">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="vigencia">Vigencia del contrato</label>
+                        <input type="text"  id="vigencia" name="vigencia"
+                            placeholder="Ej. 12 meses">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="incremento">Incremento de renta</label>
+                        <input type="text"  id="incremento" name="incremento"
+                            placeholder="Ej. Anual según contrato">
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="requisitos">Requisitos para el inquilino</label>
+                        <textarea  id="requisitos" name="requisitos" rows="3"
+                            placeholder="Ej. Aval, comprobante de ingresos, identificación..."></textarea>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- DOCUMENTACION -->
+            <section class="formulario-seccion">
+
+                <h2>8. Documentación</h2>
+                <p class="descripcion-formulario">
+                    Registra la situación de la documentación entregada para su revisión administrativa.
+                </p>
+
+                <div class="formulario-grid">
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="documentos">Documentos recibidos</label>
+                        <input type="file"  id="documentos" name="documentos[]" multiple>
+                        <small>Los documentos serán revisados por el personal administrativo.</small>
+                    </div>
+
+                    <div class="campo-formulario campo-completo">
+                        <label for="observaciones">Observaciones para administración</label>
+                        <textarea  id="observaciones" name="observaciones" rows="3"
+                            placeholder="Indica si existe información pendiente o alguna observación..."></textarea>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- BOTONES -->
+            <div class="acciones-formulario">
+
+                <a href="propiedades.html" class="btn-cancelar">
+                    Cancelar
+                </a>
+
+                <button type="submit" class="btn-guardar">
+                    Registrar inmueble
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <script src="../../js/datos.js"></script>
+
+    <script src="../../js/asesor.js"></script>
+</body>
+</html>

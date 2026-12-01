@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Detalles del inmueble</title>
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="det_propiedad">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html" class="activo">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <a href="propiedades.html" class="volver">
+                ← Volver a propiedades
+            </a>
+
+            <div class="detalle-encabezado">
+
+                <div>
+                    <h1 id="nombreDetalle">Cargando inmueble...</h1>
+
+                    <p>
+                        Clave: <span id="claveDetalle"></span> |
+                        <span id="ciudadDetalle">Cargando...</span>, Sinaloa
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUMEN DEL INMUEBLE -->
+        <section class="detalle-resumen">
+
+            
+            <div class="galeria-detalles">
+
+                <!-- FOTOGRAFÍA PRINCIPAL -->
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="../../assets/img/propiedades/Casa001/Casa001.jpg"
+                        alt="Fotografía del inmueble">
+                </div>
+
+                <!-- NAVEGACIÓN -->
+                <button
+                    type="button"
+                    class="flecha-galeria anterior"
+                    onclick="cambiarFoto(-1)">
+                    &#10094;
+                </button>
+
+                <button
+                    type="button"
+                    class="flecha-galeria siguiente"
+                    onclick="cambiarFoto(1)">
+                    &#10095;
+                </button>
+
+                <!-- CONTADOR -->
+                <div class="contador-fotos" id="contadorFotos">
+                    1 / 4
+                </div>
+
+            </div>
+
+
+            <div class="detalle-precio">
+
+                <div class="etiquetas-detalle">
+                    <span class="tipo-operacion" id="operacionDetalle">
+                    Venta
+                    </span>
+                    
+                    <span class="estado-propiedad disponible" id="estadoDetalle">
+                    Disponible
+                    </span>
+                </div>
+                
+
+                <h2 id="precioDetalle">$0 MXN</h2>
+
+                <p>Precio del inmueble</p>
+
+                <div class="detalle-caracteristicas">
+
+                    <span id="habitacionesResumen">0 habitaciones</span>
+
+                    <span id="banosResumen">0 baños</span>
+
+                    <span id="terrenoResumen">0 m² de terreno</span>
+
+                    <span id="construccionResumen">0 m² de construcción</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION GENERAL -->
+        <section class="detalle-seccion">
+
+            <h2>1. Información general</h2>
+
+            <div class="detalle-grid">
+
+                <div>
+                    <span>Nombre o referencia</span>
+                    <strong id="nombreGeneralDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Tipo de inmueble</span>
+                    <strong id="tipoDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Tipo de operación</span>
+                    <strong id="operacionGeneralDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Estado del inmueble</span>
+                    <strong id="estadoGeneralDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Habitaciones</span>
+                    <strong id="habitacionesDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Baños</span>
+                    <strong id="banosDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Superficie del terreno</span>
+                    <strong id="terrenoDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Superficie de construcción</span>
+                    <strong id="construccionDetalle">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+        <!-- UBICACION -->
+        <section class="detalle-seccion">
+
+            <h2>2. Ubicación</h2>
+
+            <div class="detalle-grid">
+
+                <div>
+                    <span>Ciudad</span>
+                    <strong id="ciudadUbicacionDetalle">-</strong>
+                </div>  
+
+                <div>
+                    <span>Colonia</span>
+                    <strong id="coloniaDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Dirección</span>
+                    <strong id="direccionDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Código postal</span>
+                    <strong id="codigoPostalDetalle">-</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- PROPIETARIO -->
+        <section class="detalle-seccion">
+
+            <h2>3. Información del propietario</h2>
+
+            <div class="detalle-grid">
+
+                <div>
+                    <span>Nombre completo</span>
+                    <strong id="propietarioDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Teléfono</span>
+                    <strong id="telefonoDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Correo electrónico</span>
+                    <strong id="correoDetalle">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+        <!-- CONDICIONES COMERCIALES -->
+        <section class="detalle-seccion">
+
+            <h2>4. Condiciones comerciales</h2>
+
+            <div class="detalle-grid">
+
+                <div>
+                    <span>Precio del inmueble</span>
+                    <strong id="precioComercialDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Contrato de exclusividad</span>
+                    <strong id="exclusividadDetalle">-</strong>
+                </div>
+
+                <div>
+                    <span>Valor del avalúo</span>
+                    <strong id="avaluoDetalle">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESCRIPCIÓN -->
+        <section class="detalle-seccion">
+
+            <h2>5. Descripción del inmueble</h2>
+
+            <p id="descripcionDetalle">
+                Cargando descripción...
+            </p>
+
+        </section>
+
+
+        <!-- DOCUMENTACIÓN -->
+        <section class="detalle-seccion">
+
+            <h2>6. Documentación</h2>
+
+            <div id="documentosLista">
+
+                <!-- JavaScript insertará aquí los documentos -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ACCIONES -->
+        <div class="acciones-detalle">
+
+            <a href="propiedades.html" class="btn-cancelar">
+                Regresar
+            </a>
+
+            <button type="button" class="btn-guardar">
+                Editar inmueble
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- SCRIPT -->
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/asesor.js"></script>
+
+</body>
+</html>

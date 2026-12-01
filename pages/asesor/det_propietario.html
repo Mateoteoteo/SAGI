@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Detalles del propietario</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="det_propietario">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html" class="activo">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Detalles del propietario</h1>
+
+            <p>Consulta la información y las propiedades asociadas.</p>
+
+        </section>
+
+
+        <!-- RESUMEN DEL PROPIETARIO -->
+        <section class="seccion">
+
+            <div class="propietario-resumen">
+
+                <div class="propietario-avatar">
+                    <span id="iniciales">-</span>
+                </div>
+
+                <div class="propietario-identidad">
+
+                    <h2 id="nombreTitulo">Cargando...</h2>
+                    <p>Clave: <span id="claveTitulo"></span></p>
+
+                    <span class="estado disponible">
+                        Propietario activo
+                    </span>
+
+                </div>
+
+                <div class="propietario-acciones">
+
+                    <a href="propietarios.html" class="btn-secundario">
+                        Regresar
+                    </a>
+
+                    
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION PERSONAL -->
+        <section class="seccion">
+
+            <h2>Información personal</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Nombre completo</span>
+                    <strong id="nombreDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Teléfono</span>
+                    <strong id="telefonoDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Correo electrónico</span>
+                    <strong id="correoDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>RFC</span>
+                    <strong id="rfcDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de identificación</span>
+                    <strong id="identificacionDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Clave del propietario</span>
+                    <strong id="claveDato">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOMICILIO -->
+        <section class="seccion">
+
+            <h2>Domicilio del propietario</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Calle y número</span>
+                    <strong id="direccionDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Colonia</span>
+                    <strong id="coloniaDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Ciudad</span>
+                    <strong id="ciudadDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Código postal</span>
+                    <strong id="cpDato">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPIEDADES ASOCIADAS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Propiedades asociadas</h2>
+                    <p>Inmuebles registrados a nombre del propietario.</p>
+                </div>
+
+                <span class="contador-propiedades" id="contadorPropiedades"></span>
+
+            </div>
+
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Propiedad</th>
+                            <th>Operación</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaPropiedades"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVACIONES -->
+        <section class="seccion">
+
+            <h2>Observaciones</h2>
+
+            <div class="observaciones-propietario">
+                <p id="observacionesDato"></p>
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION DE REGISTRO -->
+        <section class="seccion">
+
+            <h2>Información de registro</h2>
+
+            <div class="detalle-propietario-grid">
+
+                <div class="detalle-dato">
+                    <span>Fecha de registro</span>
+                    <strong id="registroDato">-</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong id="asesorDato">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/asesor_paginas.js"></script>
+</body>
+</html>

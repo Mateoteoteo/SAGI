@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Detalles del prospecto</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="det_prospecto">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html" class="activo">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+            <h1>Detalles del prospecto</h1>
+            <p>Consulta la información y preferencias del cliente interesado.</p>
+        </section>
+
+
+        <!-- RESUMEN DEL PROSPECTO -->
+        <section class="seccion">
+
+            <div class="resumen-prospecto">
+
+                <div class="avatar" id="avatarProspecto">R</div>
+
+                <div>
+                    <h2 id="nombreProspecto">Roberto Sánchez</h2>
+                    <p id="claveProspecto">PROS001</p>
+
+                    <span class="estado pendiente" id="estadoProspecto">
+                        En seguimiento
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN PERSONAL -->
+        <section class="seccion">
+
+            <h2>Información personal</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Nombre completo</span>
+                    <strong id="nombreDetalle">Roberto Sánchez</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Teléfono</span>
+                    <strong id="telefonoDetalle">667 111 2233</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Correo electrónico</span>
+                    <strong id="correoDetalle">roberto@ejemplo.com</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Medio de contacto</span>
+                    <strong id="medioContactoDetalle">WhatsApp</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREFERENCIAS DEL INMUEBLE -->
+        <section class="seccion">
+
+            <h2>Preferencias del inmueble</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Operación solicitada</span>
+                    <strong id="operacionDetalle">Compra</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de propiedad</span>
+                    <strong id="tipoPropiedadDetalle">Casa</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Ciudad de interés</span>
+                    <strong id="ciudadDetalle">Culiacán</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Colonia o zona</span>
+                    <strong id="coloniaDetalle">Tres Ríos</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Presupuesto mínimo</span>
+                    <strong id="presupuestoMinDetalle">$1,500,000 MXN</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Presupuesto máximo</span>
+                    <strong id="presupuestoMaxDetalle">$2,500,000 MXN</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Habitaciones</span>
+                    <strong id="habitacionesDetalle">3</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Baños</span>
+                    <strong id="banosDetalle">2</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPIEDADES DE INTERÉS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Propiedades de interés</h2>
+                    <p>Inmuebles que podrían coincidir con sus preferencias.</p>
+                </div>
+
+                <span class="contador-propiedades">
+                    2 propiedades
+                </span>
+
+            </div>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Propiedad</th>
+                            <th>Ubicación</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaSugeridas"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORIAL COMERCIAL -->
+        <section class="seccion">
+
+            <h2>Historial comercial</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Fecha de registro</span>
+                    <strong>20/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong>Asesor CasaFast</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Último contacto</span>
+                    <strong>25/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Próximo contacto</span>
+                    <strong>28/11/2026</strong>
+                </div>
+
+            </div>
+
+            <div class="acciones-historial">
+
+                <a href="seg_prospecto.html?id=PROS001"
+                   class="btn-principal"
+                   id="btnSeguimiento">
+                    Consultar seguimiento
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVACIONES -->
+        <section class="seccion">
+
+            <h2>Observaciones</h2>
+
+            <div class="observaciones-prospecto">
+
+                <p id="observacionesDetalle">
+                    Busca una casa en la zona de Tres Ríos.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/prospecto.js"></script>
+
+</body>
+</html>

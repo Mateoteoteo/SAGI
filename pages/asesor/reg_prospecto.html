@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Registrar prospecto</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="reg_prospecto">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html" class="activo">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado encabezado-prospectos">
+
+            <div>
+                <h1>Registrar prospecto</h1>
+                <p>Ingresa la información del nuevo cliente interesado.</p>
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section class="seccion">
+
+            <form id="formulario">
+
+                <!-- INFORMACION PERSONAL -->
+                <h2>Información personal</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Nombre completo</label>
+                        <input name="nombre" type="text"
+                               placeholder="Nombre y apellidos"
+                               required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Teléfono</label>
+                        <input name="telefono" type="tel"
+                               placeholder="667 000 0000"
+                               required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Correo electrónico</label>
+                        <input name="correo" type="email"
+                               placeholder="ejemplo@correo.com">
+                    </div>
+
+                    <div class="campo">
+                        <label>Medio de contacto</label>
+                        <select name="medio">
+                            <option value="">Seleccionar</option>
+                            <option>WhatsApp</option>
+                            <option>Teléfono</option>
+                            <option>Instagram</option>
+                            <option>Facebook</option>
+                            <option>Presencial</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- TIPO DE INTERES -->
+                <h2>Tipo de interés</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Operación solicitada</label>
+
+                        <select name="operacion" id="operacionProspecto" required>
+                            <option value="">Seleccionar</option>
+                            <option value="Compra">Compra</option>
+                            <option value="Renta">Renta</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label>Tipo de propiedad</label>
+
+                        <select name="tipo" required>
+                            <option value="">Seleccionar</option>
+                            <option>Casa</option>
+                            <option>Departamento</option>
+                            <option>Terreno</option>
+                            <option>Local comercial</option>
+                            <option>Oficina</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- PREFERENCIAS -->
+                <h2>Preferencias del inmueble</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Ciudad de interés</label>
+                        <input name="ciudad" type="text"
+                               placeholder="Ej. Culiacán">
+                    </div>
+
+                    <div class="campo">
+                        <label>Colonia o zona de interés</label>
+                        <input name="zona" type="text"
+                               placeholder="Colonia o sector">
+                    </div>
+
+                </div>
+
+
+                <!-- PRESUPUESTO -->
+                <h2>Presupuesto</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Presupuesto mínimo (MXN)</label>
+                        <input name="presupuestoMin" type="number"
+                               placeholder="Ej. 1000000"
+                               min="0">
+                    </div>
+
+                    <div class="campo">
+                        <label>Presupuesto máximo (MXN)</label>
+                        <input name="presupuestoMax" type="number"
+                               placeholder="Ej. 2500000"
+                               min="0">
+                    </div>
+
+                </div>
+
+
+                <!-- CARACTERISTICAS -->
+                <h2>Características deseadas</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Habitaciones</label>
+                        <select name="habitaciones">
+                            <option value="">Seleccionar</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5 o más</option>
+                            <option>Indiferente</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label>Baños</label>
+                        <select name="banos">
+                            <option value="">Seleccionar</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4 o más</option>
+                            <option>Indiferente</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- OBSERVACIONES -->
+                <h2>Observaciones</h2>
+
+                <div class="campo">
+
+                    <label>Comentarios adicionales</label>
+
+                    <textarea name="comentarios" rows="4"
+                        placeholder="Describe las necesidades o preferencias del prospecto..."></textarea>
+
+                </div>
+
+
+                <!-- BOTONES -->
+                <div class="acciones">
+
+                    <a href="prospectos.html" class="btn-secundario">
+                        Cancelar
+                    </a>
+
+                    <button type="submit" class="btn-principal">
+                        Registrar prospecto
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/asesor_paginas.js"></script>
+</body>
+</html>

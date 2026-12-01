@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Registrar cita</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="reg_cita">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html" class="activo">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Registrar nueva cita</h1>
+
+            <p>Programa una reunión o visita con tus clientes.</p>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section class="seccion">
+
+            <form class="formulario" id="formularioCita">
+
+                <!-- INFORMACIÓN DEL CLIENTE -->
+                <h2>Información del cliente</h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="tipoCliente">Tipo de cliente</label>
+
+                        <select id="tipoCliente" name="tipoCliente" required>
+                            <option value="">Seleccionar tipo</option>
+                            <option value="Prospecto">Prospecto</option>
+                            <option value="Propietario">Propietario</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="clienteCita">Cliente</label>
+
+                        <select id="clienteCita" name="clienteCita" required>
+                            <option value="">Seleccionar cliente</option>
+                            <option value="PROS001">Roberto Sánchez</option>
+                            <option value="PROS002">Laura Martínez</option>
+                            <option value="PROS003">Gabriela Torres</option>
+                            <option value="PROS004">Andrés Ramírez</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- INFORMACIÓN DE LA CITA -->
+                <h2>Información de la cita</h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="tipoCita">Tipo de cita</label>
+
+                        <select id="tipoCita" name="tipoCita" required>
+                            <option value="">Seleccionar tipo de cita</option>
+                            <option value="Visita">Visita a inmueble</option>
+                            <option value="Reunión">Reunión con cliente</option>
+                            <option value="Firma">Firma de documentos</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="propiedadCita">Propiedad relacionada</label>
+
+                        <select id="propiedadCita" name="propiedadCita">
+                            <option value="">Seleccionar propiedad</option>
+                            <option value="CASA001">CASA001 - Casa residencial</option>
+                            <option value="DEP002">DEP002 - Departamento</option>
+                            <option value="CASA003">CASA003 - Casa familiar</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- FECHA Y HORA -->
+                <h2>Programación</h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="fechaCita">Fecha de la cita</label>
+
+                        <input
+                            type="date"
+                            id="fechaCita"
+                            name="fechaCita"
+                            required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="horaCita">Hora de la cita</label>
+
+                        <input
+                            type="time"
+                            id="horaCita"
+                            name="horaCita"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <!-- UBICACIÓN -->
+                <h2>Ubicación</h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="lugarCita">Lugar de la cita</label>
+
+                        <select id="lugarCita" name="lugarCita" required>
+                            <option value="">Seleccionar ubicación</option>
+                            <option value="Inmueble">En el inmueble</option>
+                            <option value="Oficina">Oficina CasaFast</option>
+                            <option value="Domicilio">Domicilio del cliente</option>
+                            <option value="Virtual">Reunión virtual</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="direccionCita">Dirección o enlace</label>
+
+                        <input
+                            type="text"
+                            id="direccionCita"
+                            name="direccionCita"
+                            placeholder="Dirección o enlace de reunión">
+                    </div>
+
+                </div>
+
+
+                <!-- OBSERVACIONES -->
+                <h2>Observaciones</h2>
+
+                <div class="campo">
+                    <label for="observacionesCita">Comentarios adicionales</label>
+
+                    <textarea
+                        id="observacionesCita"
+                        name="observacionesCita"
+                        rows="4"
+                        placeholder="Describe el motivo de la cita o indicaciones importantes..."></textarea>
+                </div>
+
+
+                <!-- ACCIONES -->
+                <div class="acciones">
+
+                    <a href="citas.html" class="btn-secundario">
+                        Cancelar
+                    </a>
+
+                    <button type="submit" class="btn-principal">
+                        Registrar cita
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/reg_cita.js"></script>
+</body>
+</html>

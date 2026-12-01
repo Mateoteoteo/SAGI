@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Registrar propietario</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="reg_propietario">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html" class="activo">Propietarios</a>
+            <a href="prospecto.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <section class="encabezado">
+            <h1>Registrar propietario</h1>
+            <p>Ingresa la información del nuevo propietario.</p>
+        </section>
+
+        <section class="seccion">
+
+            <form id="formulario">
+
+                <!-- DATOS PERSONALES -->
+                <h2>Información personal</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Nombre completo</label>
+                        <input name="nombre" type="text" placeholder="Nombre y apellidos" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Teléfono</label>
+                        <input name="telefono" type="tel" placeholder="667 000 0000" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Correo electrónico</label>
+                        <input name="correo" type="email" placeholder="ejemplo@correo.com">
+                    </div>
+
+                    <div class="campo">
+                        <label>RFC</label>
+                        <input name="rfc" type="text" placeholder="RFC del propietario">
+                    </div>
+
+                    <div class="campo">
+                        <label>Tipo de identificación</label>
+                        <select name="identificacion">
+                            <option value="">Seleccionar</option>
+                            <option>INE</option>
+                            <option>Pasaporte</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- DOMICILIO -->
+                <h2>Domicilio del propietario</h2>
+
+                <div class="formulario">
+
+                    <div class="campo">
+                        <label>Calle y número</label>
+                        <input name="direccion" type="text" placeholder="Calle y número">
+                    </div>
+
+                    <div class="campo">
+                        <label>Colonia</label>
+                        <input name="colonia" type="text" placeholder="Colonia">
+                    </div>
+
+                    <div class="campo">
+                        <label>Ciudad</label>
+                        <input name="ciudad" type="text" placeholder="Ciudad">
+                    </div>
+
+                    <div class="campo">
+                        <label>Código postal</label>
+                        <input name="cp" type="text" placeholder="Código postal">
+                    </div>
+
+                </div>
+
+                <!-- OBSERVACIONES -->
+                <h2>Observaciones</h2>
+
+                <div class="campo">
+                    <textarea name="observaciones" rows="4"
+                        placeholder="Información adicional sobre el propietario..."></textarea>
+                </div>
+
+                <!-- BOTONES -->
+                <div class="acciones">
+
+                    <a href="propietarios.html" class="btn-secundario">
+                        Cancelar
+                    </a>
+
+                    <button type="submit" class="btn-principal">
+                        Registrar propietario
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/asesor_paginas.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Iniciar Sesión</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main class="main-login">
+
+        <section class="caja-login">
+
+            <h1>SAGI</h1>
+
+            <h2>Iniciar Sesión</h2>
+
+            
+            <form id="loginform">
+
+                <label for="usuario">Usuario</label>
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Correo electrónico"
+                    required
+                >
+
+                <label for="password">Contraseña</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Ingresa tu contraseña"
+                    required
+                >
+
+                <label for="rol">Tipo de usuario</label>
+                <select id="rol" required>
+                    <option value="">Selecciona tu perfil</option>
+                    <option value="asesor">Asesor inmobiliario</option>
+                    <option value="administrador">Personal administrativo</option>
+                    <option value="gerente">Gerente</option>
+                    <option value="propietario">Propietario</option>
+                    <option value="cliente">Cliente</option>
+                </select>
+
+                <button type="submit">Ingresar</button>
+
+            </form>
+
+            <p class="enlace-login">¿No tienes cuenta? <a href="registro.html">Regístrate como cliente o vendedor</a></p>
+
+
+
+            <p class="footer">CasaFast © 2026</p>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Seguimiento de prospecto</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="seg_prospectos">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html" class="activo">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Seguimiento de prospecto</h1>
+
+            <p>
+                Consulta y registra las actividades realizadas
+                durante el proceso de atención al prospecto.
+            </p>
+
+        </section>
+
+
+        <!-- RESUMEN DEL PROSPECTO -->
+        <section class="seccion">
+
+            <div class="resumen-prospecto">
+
+                <div class="avatar" id="avatarSeguimiento">R</div>
+
+                <div>
+
+                    <h2 id="nombreSeguimiento">Roberto Sánchez</h2>
+
+                    <p id="claveSeguimiento">PROS001</p>
+
+                    <span class="estado pendiente" id="estadoSeguimiento">
+                        En seguimiento
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Teléfono</span>
+                    <strong id="telefonoSeguimiento">667 111 2233</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Correo electrónico</span>
+                    <strong id="correoSeguimiento">No especificado</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de operación</span>
+                    <strong id="operacionSeguimiento">Compra</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Presupuesto</span>
+                    <strong id="presupuestoSeguimiento">$2,500,000</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Medio de contacto</span>
+                    <strong id="medioSeguimiento">WhatsApp</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong>Asesor CasaFast</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REGISTRAR ACTIVIDAD -->
+        <section class="seccion">
+
+            <h2>Registrar actividad</h2>
+
+            <p>
+                Registra una llamada, mensaje, reunión u otra actividad
+                realizada con el prospecto.
+            </p>
+
+            <form class="formulario" id="formularioActividad">
+
+                <div class="form-grid">
+
+                    <div class="campo">
+
+                        <label for="tipoActividad">Tipo de actividad</label>
+
+                        <select id="tipoActividad" required>
+                            <option value="">Seleccionar actividad</option>
+                            <option value="Llamada">Llamada</option>
+                            <option value="Mensaje">Mensaje</option>
+                            <option value="Reunión">Reunión</option>
+                            <option value="Visita">Visita</option>
+                            <option value="Correo electrónico">Correo electrónico</option>
+                            <option value="Otra actividad">Otra actividad</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="fechaActividad">Fecha</label>
+
+                        <input type="date" id="fechaActividad" required>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="horaActividad">Hora</label>
+
+                        <input type="time" id="horaActividad" required>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="resultadoActividad">Resultado</label>
+
+                        <select id="resultadoActividad" required>
+                            <option value="">Seleccionar resultado</option>
+                            <option value="Contacto establecido">Contacto establecido</option>
+                            <option value="Sin respuesta">Sin respuesta</option>
+                            <option value="Interesado">Interesado</option>
+                            <option value="Pendiente de respuesta">Pendiente de respuesta</option>
+                            <option value="No interesado">No interesado</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="descripcionActividad">Descripción de la actividad</label>
+
+                        <textarea
+                            id="descripcionActividad"
+                            rows="3"
+                            placeholder="Describe lo sucedido durante la actividad..."
+                            required></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="acciones">
+
+                    <button type="submit" class="btn-principal">
+                        Registrar actividad
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- HISTORIAL DE ACTIVIDADES -->
+        <section class="seccion">
+
+            <h2>Historial de actividades</h2>
+
+            <p>
+                Consulta las actividades realizadas con el prospecto.
+            </p>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Actividad</th>
+                            <th>Resultado</th>
+                            <th>Descripción</th>
+                            <th>Responsable</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cuerpoHistorialProspecto">
+
+                        <tr>
+                            <td colspan="6">
+                                Cargando actividades...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRÓXIMA ACTIVIDAD -->
+        <section class="seccion">
+
+            <h2>Próxima actividad</h2>
+
+            <p>
+                Programa la siguiente actividad que deberá realizarse
+                para continuar con la atención del prospecto.
+            </p>
+
+            <form class="formulario" id="formularioProximaActividad">
+
+                <div class="form-grid">
+
+                    <div class="campo">
+
+                        <label for="tipoProximaActividad">Actividad programada</label>
+
+                        <select id="tipoProximaActividad" required>
+                            <option value="">Seleccionar actividad</option>
+                            <option value="Llamada">Llamada</option>
+                            <option value="Mensaje">Mensaje</option>
+                            <option value="Reunión">Reunión</option>
+                            <option value="Visita">Visita</option>
+                            <option value="Correo electrónico">Correo electrónico</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="fechaProximaActividad">Fecha programada</label>
+
+                        <input type="date" id="fechaProximaActividad" required>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="horaProximaActividad">Hora programada</label>
+
+                        <input type="time" id="horaProximaActividad" required>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="descripcionProximaActividad">Descripción</label>
+
+                        <textarea
+                            id="descripcionProximaActividad"
+                            rows="3"
+                            placeholder="Describe la próxima actividad..."
+                            required></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="acciones">
+
+                    <button type="submit" class="btn-principal">
+                        Programar actividad
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <div class="observaciones-prospecto">
+
+                <h3>Actividad pendiente</h3>
+
+                <p id="proximaActividadRegistrada">
+                    No hay actividades programadas.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCIONES -->
+        <section class="seccion">
+
+            <div class="acciones">
+
+                <a href="prospectos.html" class="btn-secundario">
+                    Volver al listado
+                </a>
+
+                <a
+                    href="det_prospecto.html?id=PROS001"
+                    class="btn-principal"
+                    id="btnDetalleProspecto">
+                    Volver al detalle del prospecto
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../../js/datos.js"></script>
+
+    <script src="../../js/seg_prospecto.js"></script>
+
+</body>
+</html>

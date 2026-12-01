@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Gestión de prospectos</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="prospecto">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospecto.html" class="activo">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <div>
+                <h1>Gestión de prospectos</h1>
+                <p>Consulta y administra los clientes interesados en los inmuebles.</p>
+            </div>
+            <BR></BR>
+            <a href="reg_prospecto.html" class="btn-principal">
+                + Registrar prospecto
+            </a>
+
+        </section>
+
+
+        <!-- ESTADISTICAS -->
+        <section class="estadisticas">
+
+            <div class="tarjeta">
+                <h3>Total de prospectos</h3>
+                <p class="numero" id="estadistica1">0</p>
+                <span>Registrados</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Interesados en compra</h3>
+                <p class="numero" id="estadistica2">0</p>
+                <span>Compra de inmuebles</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Interesados en renta</h3>
+                <p class="numero" id="estadistica3">0</p>
+                <span>Arrendamiento</span>
+            </div>
+
+            <div class="tarjeta">
+                <h3>En seguimiento</h3>
+                <p class="numero" id="estadistica4">0</p>
+                <span>Contactos pendientes</span>
+            </div>
+
+        </section>
+
+
+        <!-- BUSCADOR Y FILTROS -->
+        <section class="seccion">
+
+            <h2>Buscar prospectos</h2>
+
+            <p>Filtra los prospectos por nombre, operación o estado.</p>
+
+            <div class="filtros">
+
+                <div class="campo">
+                    <label>Nombre o contacto</label>
+                    <input
+                        type="text"
+                        id="buscarProspecto"
+                        placeholder="Buscar prospecto..."
+                    >
+                </div>
+
+                <div class="campo">
+                    <label>Tipo de interés</label>
+
+                    <select id="filtroOperacion">
+                        <option value="">Todos</option>
+                        <option value="Compra">Compra</option>
+                        <option value="Renta">Renta</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Estado</label>
+
+                    <select id="filtroEstado">
+                        <option value="">Todos</option>
+                        <option value="Nuevo">Nuevo</option>
+                        <option value="En seguimiento">En seguimiento</option>
+                        <option value="Interesado">Interesado</option>
+                        <option value="Convertido">Convertido</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE PROSPECTOS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Prospectos registrados</h2>
+                    <p>Consulta la información de tus clientes potenciales.</p>
+                </div>
+
+            </div>
+
+            <div class="tabla-contenedor">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Nombre completo</th>
+                            <th>Teléfono</th>
+                            <th>Interés</th>
+                            <th>Presupuesto</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaProspectos"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/asesor_paginas.js"></script>
+</body>
+</html>

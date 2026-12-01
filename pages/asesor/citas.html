@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGI | Gestión de citas</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="citas">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html" class="activo">Citas</a>
+            <a href="operaciones.html">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado encabezado-prospectos">
+
+            <div>
+                <h1>Gestión de citas</h1>
+                <p>Administra las reuniones y visitas programadas con tus clientes.</p>
+            </div>
+
+            <a href="reg_cita.html" class="btn-principal">
+                + Registrar cita
+            </a>
+
+        </section>
+
+
+        <!-- RESUMEN DE CITAS -->
+        <section class="estadisticas">
+
+            <div class="tarjeta-estadistica">
+                <span>Total de citas</span>
+                <h2 id="totalCitas">12</h2>
+                <p>Registradas</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>Programadas</span>
+                <h2 id="citasProgramadas">5</h2>
+                <p>Pendientes de realizar</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>Completadas</span>
+                <h2 id="citasCompletadas">5</h2>
+                <p>Realizadas</p>
+            </div>
+
+            <div class="tarjeta-estadistica">
+                <span>Canceladas</span>
+                <h2 id="citasCanceladas">2</h2>
+                <p>No realizadas</p>
+            </div>
+
+        </section>
+
+
+        <!-- FILTROS -->
+        <section class="seccion">
+
+            <h2>Consultar citas</h2>
+
+            <div class="filtros">
+
+                <div class="campo">
+                    <label for="buscarCita">Buscar cita</label>
+                    <input
+                        type="text"
+                        id="buscarCita"
+                        placeholder="Buscar por cliente o propiedad">
+                </div>
+
+                <div class="campo">
+                    <label for="filtroTipo">Tipo de cita</label>
+                    <select id="filtroTipo">
+                        <option value="">Todos</option>
+                        <option value="Visita">Visita a inmueble</option>
+                        <option value="Reunión">Reunión con cliente</option>
+                        <option value="Firma">Firma de documentos</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="filtroEstadoCita">Estado</label>
+                    <select id="filtroEstadoCita">
+                        <option value="">Todos</option>
+                        <option value="Pendiente">Pendiente de confirmar</option>
+                            <option value="Programada">Programada</option>
+                        <option value="Completada">Completada</option>
+                        <option value="Cancelada">Cancelada</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE CITAS -->
+        <section class="seccion">
+
+            <div class="modulo-encabezado">
+
+                <div>
+                    <h2>Listado de citas</h2>
+                    <p>Consulta y administra las citas de tus clientes.</p>
+                </div>
+
+                <span class="contador-propiedades" id="contadorCitas">
+                    5 citas
+                </span>
+
+            </div>
+
+
+            <div class="tabla-contenedor">
+
+                <table id="tablaCitas">
+
+                    <thead>
+                        <tr>
+                            <th>Clave</th>
+                            <th>Cliente</th>
+                            <th>Tipo de cita</th>
+                            <th>Propiedad</th>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>CIT001</td>
+                            <td>Roberto Sánchez</td>
+                            <td>Visita</td>
+                            <td>CASA001</td>
+                            <td>28/11/2026</td>
+                            <td>10:00 AM</td>
+                            <td>
+                                <span class="estado pendiente">Programada</span>
+                            </td>
+                            <td>
+                                <a href="det_cita.html?id=CIT001" class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>CIT002</td>
+                            <td>Laura Martínez</td>
+                            <td>Reunión</td>
+                            <td>DEP002</td>
+                            <td>29/11/2026</td>
+                            <td>12:00 PM</td>
+                            <td>
+                                <span class="estado pendiente">Programada</span>
+                            </td>
+                            <td>
+                                <a href="det_cita.html?id=CIT002" class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>CIT003</td>
+                            <td>Gabriela Torres</td>
+                            <td>Visita</td>
+                            <td>CASA003</td>
+                            <td>25/11/2026</td>
+                            <td>09:00 AM</td>
+                            <td>
+                                <span class="estado disponible">Completada</span>
+                            </td>
+                            <td>
+                                <a href="det_cita.html?id=CIT003" class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>CIT004</td>
+                            <td>Andrés Ramírez</td>
+                            <td>Firma</td>
+                            <td>CASA003</td>
+                            <td>24/11/2026</td>
+                            <td>04:00 PM</td>
+                            <td>
+                                <span class="estado cancelado">Cancelada</span>
+                            </td>
+                            <td>
+                                <a href="det_cita.html?id=CIT004" class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>CIT005</td>
+                            <td>María López</td>
+                            <td>Reunión</td>
+                            <td>DEP002</td>
+                            <td>30/11/2026</td>
+                            <td>11:00 AM</td>
+                            <td>
+                                <span class="estado pendiente">Programada</span>
+                            </td>
+                            <td>
+                                <a href="det_cita.html?id=CIT005" class="btn-tabla">
+                                    Ver detalles
+                                </a>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/citas.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SAGI | Detalle de operación</title>
+
+    <link rel="stylesheet" href="../../css/asesor.css">
+</head>
+
+<body data-rol="asesor" data-pagina="det_operacion">
+
+    <!-- MENU SUPERIOR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SAGI</h2>
+            <span>CasaFast</span>
+        </div>
+
+        <nav class="menu">
+            <a href="asesor.html">Inicio</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="propietarios.html">Propietarios</a>
+            <a href="prospectos.html">Prospectos</a>
+            <a href="citas.html">Citas</a>
+            <a href="operaciones.html" class="activo">Operaciones</a>
+        </nav>
+
+        <div class="usuario">
+            <span>Asesor</span>
+            <a href="../../index.html">Cerrar sesión</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado">
+
+            <h1>Detalle de la operación</h1>
+
+            <p>Consulta la información comercial y administrativa de la operación inmobiliaria.</p>
+
+        </section>
+
+
+        <!-- RESUMEN DE LA OPERACIÓN -->
+        <section class="seccion">
+
+            <div class="resumen-prospecto">
+
+                <div class="avatar" id="avatarOperacion">O</div>
+
+                <div>
+
+                    <h2 id="claveOperacion">OPE001</h2>
+
+                    <p id="tipoOperacion">Venta</p>
+
+                    <span class="estado pendiente" id="estadoOperacion">
+                        En proceso
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DEL CLIENTE -->
+        <section class="seccion">
+
+            <h2>Información del cliente</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Nombre del cliente</span>
+                    <strong id="nombreCliente">Roberto Sánchez</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de cliente</span>
+                    <strong id="tipoCliente">Prospecto</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Identificador del cliente</span>
+                    <strong id="idCliente">PROS001</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DEL INMUEBLE -->
+        <section class="seccion">
+
+            <h2>Información del inmueble</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Clave de propiedad</span>
+                    <strong id="clavePropiedad">CASA001</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Tipo de inmueble</span>
+                    <strong id="tipoInmueble">Casa residencial</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Ubicación</span>
+                    <strong id="ubicacionPropiedad">Culiacán, Sinaloa</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Precio publicado</span>
+                    <strong id="precioPublicado">$2,500,000 MXN</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN COMERCIAL -->
+        <section class="seccion">
+
+            <h2>Información comercial</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Tipo de operación</span>
+                    <strong id="tipoOperacionDetalle">Venta</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Precio acordado</span>
+                    <strong id="precioAcordado">$2,450,000 MXN</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Fecha de inicio</span>
+                    <strong id="fechaInicio">20/11/2026</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Asesor responsable</span>
+                    <strong id="asesorResponsable">Asesor CasaFast</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SITUACIÓN DOCUMENTAL -->
+        <section class="seccion">
+
+            <h2>Situación documental</h2>
+
+            <div class="detalle-prospecto-grid">
+
+                <div class="detalle-dato">
+                    <span>Estado de documentación</span>
+                    <strong id="estadoDocumentacion">En revisión</strong>
+                </div>
+
+                <div class="detalle-dato">
+                    <span>Documentos pendientes</span>
+                    <strong id="documentosPendientes">2 documentos</strong>
+                </div>
+
+            </div>
+
+            <div class="observaciones-prospecto">
+
+                <p id="observacionesDocumentacion">
+                    Se encuentra pendiente la revisión de documentación necesaria para continuar con la operación.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVACIONES GENERALES -->
+        <section class="seccion">
+
+            <h2>Observaciones generales</h2>
+
+            <div class="observaciones-prospecto">
+
+                <p id="observacionesOperacion">
+                    Operación de compraventa en proceso de revisión y formalización.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCIONES -->
+        <section class="seccion">
+
+            <div class="acciones">
+
+                <a href="operaciones.html" class="btn-secundario">
+                    Volver al listado
+                </a>
+
+                <a href="seg_operacion.html?id=OPE001"
+                   class="btn-principal"
+                   id="btnSeguimientoOperacion">
+                    Consultar seguimiento
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../../js/datos.js"></script>
+    <script src="../../js/det_operacion.js"></script>
+
+</body>
+</html>
